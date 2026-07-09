@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "GolfSwingFix",
+    "slug": "GolfSwingFix",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "scheme": "golfswingfix",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.golfswingfix.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "GolfSwingFix needs camera access to record your golf swing.",
+        "NSMicrophoneUsageDescription": "GolfSwingFix records audio along with your swing video.",
+        "NSPhotoLibraryUsageDescription": "GolfSwingFix needs access to your photo library so you can pick a swing video to analyze.",
+        "NSPhotoLibraryAddUsageDescription": "GolfSwingFix can save your recorded swing to your photo library."
+      }
+    },
+    "android": {
+      "package": "com.golfswingfix.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-video",
+      "expo-dev-client",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "GolfSwingFix needs camera access to record your golf swing.",
+          "microphonePermission": "GolfSwingFix records audio along with your swing video.",
+          "recordAudioAndroid": true
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "GolfSwingFix needs access to your photo library to pick a swing video."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "GolfSwingFix needs access to your photo library.",
+          "savePhotosPermission": "GolfSwingFix can save your recorded swing videos."
+        }
+      ]
+    ]
+  }
+}
